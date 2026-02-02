@@ -1,0 +1,7 @@
+plotly
+skyfield
+pandas
+numpy
+requests
+kaleido
+pillow
